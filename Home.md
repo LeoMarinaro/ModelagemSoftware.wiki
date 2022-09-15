@@ -15,8 +15,8 @@
 <p>Me chamo Leonardo Pilotto Marinaro, tenho 20 anos, e estou cursando o 5ºciclo de Ciência da Computação na FEI, com previsão de término para dezembro de 2023. Tenho conhecimentos nas linguagens: Python, C, Javascript e Java. Além de possuir conhecimento em logica na programação e experiência profissional lecionando aulas de física e matemática.</p>
 
 <br>
-<p>Rafael</p>
-<p>Me chamo Rafael Carraro Martins e, hoje venho falar um pouquinho sobre mim, nasci em abril de 2002, estou cursando ciências da computação na FEI, com previsão de término para final de  2023, tenho paixão pela área de computação, sou uma pessoa um pouco ansiosa e tímida, sendo como meu maior foco, tentar quebrar essa barreira mental. Tenho um conhecimento em algumas linguagens de computação como: Python, java, Javascript, c, entre outras. </p>
+<p>Guilherme</p>
+<p>Me chamo Guilherme Zymberg, tenho 20 anos e sou estudante de Ciência da Computação no Centro Universitário FEI, com previsão de término para dezembro de 2023. Tenho inglês fluente certificado pelo exame de Cambridge CAE e tenho um certificado do curso de desenvolvimento de jogos PLAYGAME da escola SAGA, além de conhecimentos em Python, Java e Javascript.</p>
 
 
 </html>
