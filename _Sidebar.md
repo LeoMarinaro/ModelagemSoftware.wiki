@@ -13,7 +13,7 @@
 * [Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pr%C3%A9-Pagamento)
 * [Pós-Pagamento]
 * [Avaliar Proposta]
-* [Aceitar Proposta]
+* [Aceitar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Aceitar-Proposta)
 * [Rejeitar Proposta]
 * [Cancelar Presença]
 * [Visualizar Festas]
