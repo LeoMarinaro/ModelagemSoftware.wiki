@@ -4,4 +4,4 @@
 
 **Casos de uso**
 
-[Diagrama Caso de Usos]
+Diagrama Caso de Usos
