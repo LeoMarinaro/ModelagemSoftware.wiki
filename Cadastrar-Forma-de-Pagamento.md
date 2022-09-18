@@ -6,7 +6,14 @@
 | 3. O Cliente seleciona a opção de cadastrar um novo cartão; | 4. O sistema solicita as informações do cartão; |
 | 5. O Cliente entra com as informações do cartão; | 6. O sistema confirma o sucesso da operação; |
 
-Fluxo Alternativo - C
+Fluxo Alternativo - Alterações no cartão
+
+| Cliente | Sistema |
+| --- | --- |
+| 1. O Cliente entra no perfil e vai para seus cartões salvos; | 2. O sistema exibe os cartões salvos; |
+| 3. O Cliente seleciona um dos cartões; | 4. O sistema exibe as informaçoes do cartão; |
+| 5. O Cliente solicita alterar as informações do cartão; | 6. O sistema solicita as novas informações; |
+
 Fluxo Alternativo - Remoção do Cartão
 
 | Cliente | Sistema |
