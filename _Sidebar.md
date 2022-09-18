@@ -4,4 +4,4 @@
 
 **Casos de uso**
 
-Diagrama Caso de Usos
+[Diagrama Casos de Uso](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-Caso-de-Usos)
