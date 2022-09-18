@@ -1,9 +1,9 @@
 * Para realizar essa operação, o Prestador deve ter aceitado uma proposta antes
 
-| Cliente | Sistema |
+| Prestador| Sistema |
 | --- | --- |
-| 1. O Cliente seleciona uma festa; | 2. O sistema exibe a festa e o botão para solicitar um prestador; |
-| 3. O Cliente solicita a busca por um prestador; | 4. O sistema exibe a caixa de busca; |
-| 5. O Cliente preenche a caixa de busca; | 6. O sistema exibe os prestadores de acordo com as preferências do Cliente; |
-| 7. O Cliente seleciona um prestador e solicita seu serviço; | 8. O sistema solicita as informações para os horários do prestador; |
-| 9. O Cliente entra com as informações; | 10. O sistema confirma a solicitação, envia para o prestador (ver [Avaliar Proposta]
+| 1. O Prestador solicita festas que participara; | 2. O sistema exibe as festas; |
+| 3. O Prestador seleciona uma festa; | 4. O sistema envia as informações da festa com a opção de cancelamento; |
+| 5. O Prestador seleciona a opção de cancelamento; | 6. O sistema envia a confirmação do cancelamento; |
+| 7. O Cliente confirma o cancelamento; | 8. O sistema cancela a presença e tira o dinheiro do prestador, avisa devolve o dinheiro ao cliente e envia o aviso ao prestador; |
+| 9. O Prestador recebe o aviso de multa no próximo show; 
