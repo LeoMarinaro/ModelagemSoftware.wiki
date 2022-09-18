@@ -1,5 +1,7 @@
 * Para realizar essa operação, o Prestador deve ter aceitado uma proposta antes
 
+**Fluxo Principal**
+
 | Prestador| Sistema |
 | --- | --- |
 | 1. O Prestador solicita festas que participara; | 2. O sistema exibe as festas; |
