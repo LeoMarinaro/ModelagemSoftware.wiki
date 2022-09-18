@@ -21,3 +21,5 @@
 
 **Classes**
 * [Diagrama de Classes](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-Caso-de-Usos)
+
+**Diagramas de Sequencias**
