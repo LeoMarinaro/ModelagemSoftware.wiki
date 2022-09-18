@@ -1,6 +1,6 @@
 * Para realizar essa operação, o cliente deve ter se cadastrado.
 
-**Fluxo Alternativo - Alterações na conta**
+**Fluxo Primário - Alterações na conta**
 
 | Cliente | Sistema |
 | --- | --- |
