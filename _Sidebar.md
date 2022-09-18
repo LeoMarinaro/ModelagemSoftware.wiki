@@ -1,16 +1,14 @@
 **Principal**
-
 [Home](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Home/_edit)
 
 **Casos de uso**
-
 * [Diagrama Casos de Uso](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-Caso-de-Usos)
 * [Cadastrar Forma de Pagamento]
 * [Cadastrar Conta]
-[Manter Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Festa)
-[Buscar Banda]
-[Manter Festa]
-[Reservar Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reservar-Prestador)
-[Avaliar Show]
-[Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pr%C3%A9-Pagamento)
-[Pós-Pagamento]
+* [Manter Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Festa)
+* [Buscar Banda]
+* [Manter Festa]
+* [Reservar Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reservar-Prestador)
+* [Avaliar Show]
+* [Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pr%C3%A9-Pagamento)
+* [Pós-Pagamento]
