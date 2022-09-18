@@ -1,5 +1,7 @@
 * Para realizar essa operação, o cliente deve ter se cadastrado.
 
+**Fluxo Principal**
+
 | Prestador | Sistema |
 | --- | --- |
 | 1. O Prestador aceita a proposta feita pelo cliente; | 2. O sistema pede confirmação; |
