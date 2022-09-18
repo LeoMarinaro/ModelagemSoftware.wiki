@@ -12,17 +12,17 @@
 
 | Cliente | Sistema |
 | --- | --- |
-| 1a. O Cliente solicita o cancelamento da festa; | 2a. O sistema pede a confirmação da alteração; |
-| 3a. O Cliente confirma; | 4a. O sistema confirma o cancelamento e notifica o prestador caso haja um; |
+| 1.1. O Cliente solicita o cancelamento da festa; | 1.2. O sistema pede a confirmação da alteração; |
+| 1.3. O Cliente confirma; | 1.4. O sistema confirma o cancelamento e notifica o prestador caso haja um; |
 
 **Fluxo Alternativo - Atualização da Festa:**
 
 | Cliente | Sistema |
 | --- | --- |
-| 1b. O Cliente solicita a alteração dos dados; | 2b. O sistema pede a confirmação da alteração; |
-| 3b. O Cliente confirma; | 4b. O sistema pergunta qual alteração será feita; |
-| 5b. O Cliente informa qual alteração será feita; | 6b. O sistema pergunta o que será alterado; |
-| 7b. O Cliente informa a alteração; | 8b. O sistema salva e pede a confirmação do prestador caso haja um; |
+| 1.1.1. O Cliente solicita a alteração dos dados; | 1.1.2. O sistema pede a confirmação da alteração; |
+| 1.1.3. O Cliente confirma; | 1.1.4. O sistema pergunta qual alteração será feita; |
+| 1.1.5. O Cliente informa qual alteração será feita; | 1.1.6. O sistema pergunta o que será alterado; |
+| 1.1.7. O Cliente informa a alteração; | 1.1.8. O sistema salva e pede a confirmação do prestador caso haja um; |
 
 * O sistema vai esperar o prestador solicitado confirmar a alteração
 
