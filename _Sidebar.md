@@ -33,8 +33,6 @@
 * [Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pré-Pagamento-Sequência)
 * [Pós-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pós-Pagamento-Sequência)
 * [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Proposta-Sequência)
-* [Aceitar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Aceitar-Proposta-Sequência)
-* [Rejeitar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Rejeitar-Proposta-Sequência)
 * [Cancelar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cancelar-Presen%C3%A7a-Sequencia)
 * [Visualizar Festas](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Visualizar-Festas-Sequencia)
 * [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Comprovar-Presen%C3%A7a---Sequencia)
