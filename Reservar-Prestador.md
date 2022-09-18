@@ -1,0 +1,9 @@
+* Para realizar essa operação, o cliente deve ter se cadastrado.
+
+| Cliente | Sistema |
+| --- | --- |
+| 1. O Cliente seleciona uma festa; | 2. O sistema exibe a festa e o botão para solicitar um prestador; |
+| 1. O Cliente solicita a busca por um prestador; | 2. O sistema exibe a caixa de busca; |
+| 3. O Cliente preenche a caixa de busca; | 4. O sistema exibe os prestadores de acordo com as preferências do Cliente; |
+| 5. O Cliente seleciona um prestador e solicita seu serviço; | 6. O sistema solicita as informações para os horários do prestador; |
+| 7. O Cliente entra com as informações; | 8. O sistema confirma a solicitação e envia o pedido para o prestador, ver [Avaliar Propostas](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Propostas); |
