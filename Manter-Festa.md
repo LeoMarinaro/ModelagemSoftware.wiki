@@ -6,7 +6,7 @@
 | 1. O Cliente solicita a criação de uma nova festa; | 2. O sistema pergunta as informações da festa; |
 | 3. O Cliente entra com as informações da festa e confirma; | 4. O sistema recebe as informações e salva a festa; |
 
-* Se o cliente quiser buscar uma banda, ir para Buscar Banda
+* Se o cliente quiser buscar uma banda, ir para [Buscar Banda](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Buscar-Banda)
 
 Fluxo Alternativo - Cancelamento da Festa:
 
