@@ -1,5 +1,5 @@
 * Para realizar essa operação, o cliente deve ter se cadastrado.
-
+**Fluxo Principal**
 | Cliente | Sistema |
 | --- | --- |
 | 1. O Cliente seleciona uma festa; | 2. O sistema exibe a festa e o botão para solicitar um prestador; |
