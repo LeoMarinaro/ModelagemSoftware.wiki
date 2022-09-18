@@ -3,18 +3,18 @@
 
 **Casos de uso**
 * [Diagrama Casos de Uso](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-Caso-de-Usos)
-* [Cadastrar Forma de Pagamento]
-* [Cadastrar Conta]
-* [Manter Conta]
+* [Cadastrar Forma de Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Forma-de-Pagamento)
+* [Cadastrar Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Conta)
+* [Manter Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Conta)
 * [Buscar Banda](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Buscar-Banda)
 * [Manter Festa](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Festa)
 * [Reservar Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reservar-Prestador)
-* [Avaliar Festa]
+* [Avaliar Festa]((https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Festa)
 * [Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pr%C3%A9-Pagamento)
-* [Pós-Pagamento]
+* [Pós-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/P%C3%B3s-Pagamento)
 * [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Propostas)
 * [Aceitar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Aceitar-Proposta)
 * [Rejeitar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Rejeitar-Proposta)
-* [Cancelar Presença]
-* [Visualizar Festas]
-* [Comprovar Presença]
+* [Cancelar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cancelar-Presença)
+* [Visualizar Festas](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Visualizar-Festas)
+* [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Comprovar-Presença)
