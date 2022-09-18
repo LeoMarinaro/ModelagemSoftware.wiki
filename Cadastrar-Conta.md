@@ -17,7 +17,7 @@
 
 Volta para o Fluxo Principal no numero 7;
 
-**Fluxo Alternativo - Usuário é Prestador-Grupo
+**Fluxo Alternativo - Usuário é Prestador-Grupo**
 | Prestador| Sistema |
 | --- | --- |
 | 3.3.1. O Usuário seleciona prestador; | 3.3.2. O sistema pergunta se é individual ou grupo; |
