@@ -4,9 +4,9 @@
 
 **Casos de uso**
 
-[Diagrama Casos de Uso](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-Caso-de-Usos)
-[Cadastrar Forma de Pagamento]
-[Cadastrar Conta]
+* [Diagrama Casos de Uso](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-Caso-de-Usos)
+* [Cadastrar Forma de Pagamento]
+* [Cadastrar Conta]
 [Manter Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Festa)
 [Buscar Banda]
 [Manter Festa]
