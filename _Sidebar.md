@@ -9,7 +9,7 @@
 * [Buscar Banda]
 * [Manter Festa](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Festa)
 * [Reservar Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reservar-Prestador)
-* [Avaliar Show]
+* [Avaliar Festa]
 * [Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pr%C3%A9-Pagamento)
 * [Pós-Pagamento]
 * [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Propostas)
