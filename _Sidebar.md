@@ -12,5 +12,5 @@
 [Manter Festa]
 [Reservar Prestador]
 [Avaliar Show]
-[Pré-Pagamento]
+[Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pr%C3%A9-Pagamento)
 [Pós-Pagamento]
