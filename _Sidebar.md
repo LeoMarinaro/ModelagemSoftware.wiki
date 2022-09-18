@@ -18,3 +18,6 @@
 * [Cancelar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cancelar-Presença)
 * [Visualizar Festas](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Visualizar-Festas)
 * [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Comprovar-Presença)
+
+**Classes**
+* [Diagrama de Classes](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-Caso-de-Usos)
