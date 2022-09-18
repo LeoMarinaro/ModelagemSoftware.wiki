@@ -14,7 +14,7 @@
 * [Pós-Pagamento]
 * [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Propostas)
 * [Aceitar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Aceitar-Proposta)
-* [Rejeitar Proposta]()
+* [Rejeitar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Rejeitar-Proposta)
 * [Cancelar Presença]
 * [Visualizar Festas]
 * [Comprovar Presença]
