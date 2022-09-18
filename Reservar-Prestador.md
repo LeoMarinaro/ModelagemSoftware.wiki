@@ -6,4 +6,6 @@
 | 3. O Cliente solicita a busca por um prestador; | 4. O sistema exibe a caixa de busca; |
 | 5. O Cliente preenche a caixa de busca; | 6. O sistema exibe os prestadores de acordo com as preferências do Cliente; |
 | 7. O Cliente seleciona um prestador e solicita seu serviço; | 8. O sistema solicita as informações para os horários do prestador; |
-| 9. O Cliente entra com as informações; | 10. O sistema confirma a solicitação e envia o pedido para o prestador, ver [Avaliar Propostas](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Propostas); |
+| 9. O Cliente entra com as informações; | 10. O sistema confirma a solicitação, envia para o prestador (ver [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Proposta) e inicia o [Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pré-Pagamnto) |
+
+
