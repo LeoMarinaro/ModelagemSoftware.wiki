@@ -1,6 +1,6 @@
 * Para realizar essa operação, o cliente deve ter se cadastrado.
 
-Fluxo Principal - Pós-pagamento com cartão
+**Fluxo Principal - Pós-pagamento com cartão**
 
 | Cliente | Sistema |
 | --- | --- |
@@ -9,7 +9,7 @@ Fluxo Principal - Pós-pagamento com cartão
 | 5. O Cliente seleciona um dos cartões; | 6. O sistema pede confirmação do cartão selecionado; |
 | 7. O Cliente confirma o cartão selecionado; | 8. O sistema realiza o pré pagamento, envia para o prestador e exibe a tela de avaliação do profissional|
 
-Fluxo Alternativo - Pós-pagamento com PIX
+**Fluxo Alternativo - Pós-pagamento com PIX**
 
 | Cliente | Sistema |
 | --- | --- |
