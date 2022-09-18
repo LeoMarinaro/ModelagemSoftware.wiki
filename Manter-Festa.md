@@ -1,6 +1,6 @@
 * Para realizar essa operação, o cliente deve ter se cadastrado.
 
-
+**Fluxo Principal**
 | Cliente | Sistema |
 | --- | --- |
 | 1. O Cliente solicita a criação de uma nova festa; | 2. O sistema pergunta as informações da festa; |
@@ -8,14 +8,14 @@
 
 * Se o cliente quiser buscar uma banda, ir para [Buscar Banda](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Buscar-Banda)
 
-Fluxo Alternativo - Cancelamento da Festa:
+**Fluxo Alternativo - Cancelamento da Festa:**
 
 | Cliente | Sistema |
 | --- | --- |
 | 1a. O Cliente solicita o cancelamento da festa; | 2a. O sistema pede a confirmação da alteração; |
 | 3a. O Cliente confirma; | 4a. O sistema confirma o cancelamento e notifica o prestador caso haja um; |
 
-Fluxo Alternativo - Atualização da Festa:
+**Fluxo Alternativo - Atualização da Festa:**
 
 | Cliente | Sistema |
 | --- | --- |
