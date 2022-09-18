@@ -12,7 +12,7 @@
 
 <br>
 <p>Leonardo</p>
-<p>Me chamo Leonardo Pilotto Marinaro, tenho 20 anos, e estou cursando o 5ºciclo de Ciência da Computação na FEI, com previsão de término para dezembro de 2023. Tenho conhecimentos nas linguagens: Python, C, Javascript e Java. Além de possuir conhecimento em logica na programação e experiência profissional lecionando aulas de física e matemática.</p>
+<p>Me chamo Leonardo Pilotto Marinaro, tenho 20 anos, e estou cursando o 6ºciclo de Ciência da Computação na FEI, com previsão de término para dezembro de 2023. Tenho conhecimentos nas linguagens: Python, C, Javascript e Java. Além de possuir conhecimento em logica na programação e experiência profissional lecionando aulas de física e matemática.</p>
 
 <br>
 <p>Guilherme</p>
