@@ -1,4 +1,4 @@
-** Fluxo Principal
+** Fluxo Principal **
 
 | Cliente | Sistema |
 | --- | --- |
@@ -8,7 +8,7 @@
 | 7. O Usuário envia código recebido por e-mail; | 8. O sistema informa que o cadastro foi realizado com sucesso; |
 
 
-** Fluxo Alternativo
+** Fluxo Alternativo **
 | Prestador| Sistema |
 | --- | --- |
 | 3.1. O Usuário seleciona prestador; | 3.2. O sistema pergunta se é individual ou grupo; |
