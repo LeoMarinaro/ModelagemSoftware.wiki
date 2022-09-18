@@ -1,5 +1,7 @@
 * Para realizar essa operação, a Festa já deve ter acontecido
 
+**Fluxo Principal**
+
 | Prestador| Sistema |
 | --- | --- |
 | 1. O Prestador acessa o aplicativo após a festa; |2. O sistema informa que o cliente duvidou sua aparição na festa; |
