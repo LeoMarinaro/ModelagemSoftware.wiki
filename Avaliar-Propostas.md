@@ -8,6 +8,9 @@
 | 3. O Prestador seleciona uma das propostas de festa; | 4. O sistema exibe as informações da proposta; |
 
 **Fluxo Alternativo - Alteração de Festa**
+
+| Prestador | Sistema |
+| --- | --- |
 | 2.1. O Prestador seleciona uma das propostas de alteração de festa; | 4. O sistema exibe as informações da alteração; |
 
 
