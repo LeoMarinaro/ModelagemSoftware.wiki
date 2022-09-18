@@ -37,4 +37,4 @@
 * [Rejeitar Proposta]()
 * [Cancelar Presença]()
 * [Visualizar Festas]()
-* [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/_new)
+* [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Comprovar-Presen%C3%A7a---Sequencia)
