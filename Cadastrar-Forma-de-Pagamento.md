@@ -1,5 +1,7 @@
 * Para realizar essa operação, o cliente deve ter se cadastrado.
 
+**Fluxo Principal**
+
 | Cliente | Sistema |
 | --- | --- |
 | 1. O Cliente entra no perfil e vai para seus cartões salvos; | 2. O sistema exibe os cartões salvos; |
