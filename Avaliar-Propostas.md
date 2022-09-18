@@ -1,5 +1,7 @@
 * Para realizar essa operação, o cliente deve ter se cadastrado.
 
+**Fluxo Principal**
+
 | Prestador | Sistema |
 | --- | --- |
 | 1. O Prestador acessa a página de propostas; | 2. O sistema exibe as propostas feitas para o prestador; |
