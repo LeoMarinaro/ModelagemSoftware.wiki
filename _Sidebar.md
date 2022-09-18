@@ -23,7 +23,6 @@
 * [Diagrama de Classes](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-Caso-de-Usos)
 
 **Diagramas de Sequencias**
-* [Diagrama Casos de Uso]()
 * [Cadastrar Forma de Pagamento]()
 * [Cadastrar Conta]()
 * [Manter Conta]()
