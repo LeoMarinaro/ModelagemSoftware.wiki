@@ -1,5 +1,7 @@
 * Para realizar essa operação, o cliente deve ter se cadastrado.
 
+**Fluxo Principal**
+
 | Cliente | Sistema |
 | --- | --- |
 | 1. O Cliente solicita a busca por um prestador; | 2. O sistema exibe a caixa de busca; |
