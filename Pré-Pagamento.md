@@ -13,7 +13,7 @@
 
 | Cliente | Sistema |
 | --- | --- |
-| 1. O Cliente inicia o pré-pagamento; | 2. O sistema exibe as opções de pagamento; |
-| 3. O Cliente seleciona o pagamento por PIX; | 4. O sistema exibe o código PIX e aguarda o pagamento; |
-| 5. O Cliente realiza o pagamento por PIX; | 6. O sistema confirma o paga; |
-| 7. O Cliente confirma o cartão selecionado; | 8. O sistema realiza o pré pagamento e envia para o prestador |
+| 1.1. O Cliente inicia o pré-pagamento; | 1.2. O sistema exibe as opções de pagamento; |
+| 1.3. O Cliente seleciona o pagamento por PIX; | 1.4. O sistema exibe o código PIX e aguarda o pagamento; |
+| 1.5. O Cliente realiza o pagamento por PIX; | 1.6. O sistema confirma o pagamento; |
+| 1.6. O Cliente confirma o cartão selecionado; | 1.8. O sistema realiza o pré pagamento e envia para o prestador |
