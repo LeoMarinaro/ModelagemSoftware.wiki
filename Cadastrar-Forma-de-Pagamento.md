@@ -13,7 +13,7 @@ Fluxo Alternativo - Alterações no cartão
 | 1. O Cliente entra no perfil e vai para seus cartões salvos; | 2. O sistema exibe os cartões salvos; |
 | 3. O Cliente seleciona um dos cartões; | 4. O sistema exibe as informaçoes do cartão; |
 | 5. O Cliente solicita alterar as informações do cartão; | 6. O sistema solicita as novas informações; |
-| 7. O Cliente entra com as novas informações; | 6. O sistema salva as novas informações e confirma o sucesso da operação; |
+| 7. O Cliente entra com as novas informações; | 8. O sistema salva as novas informações e confirma o sucesso da operação; |
 
 Fluxo Alternativo - Remoção do Cartão
 
