@@ -37,4 +37,4 @@
 * [Rejeitar Proposta]()
 * [Cancelar Presença]()
 * [Visualizar Festas]()
-* [Comprovar Presença]()
+* [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/_new)
