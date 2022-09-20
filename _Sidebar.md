@@ -20,7 +20,7 @@
 * [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Comprovar-Presença)
 
 **Classes**
-* [Diagrama de Classes](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-Caso-de-Usos)
+* [Diagrama de Classes](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-De-Classes)
 
 **Diagramas de Sequencias**
 * [Cadastrar Forma de Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Forma-de-Pagamento-Sequência)
