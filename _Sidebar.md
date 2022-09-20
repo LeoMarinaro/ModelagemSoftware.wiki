@@ -23,6 +23,7 @@
 * [Diagrama de Classes](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-De-Classes)
 
 **Diagramas de Sequencias**
+* [Menu](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagramas-de-Sequência)
 * [Cadastrar Forma de Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Forma-de-Pagamento-Sequência)
 * [Cadastrar Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Conta-Sequência)
 * [Manter Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Conta-Sequência)
