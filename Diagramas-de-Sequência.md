@@ -3,3 +3,5 @@
 * [Reservar Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reservar-Prestador-Sequência)
 * [Avaliar Festa](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Festa)
 * [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Proposta)
+* [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Comprovar-Presença)
+* [Visualizar Festas](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Visualizar-Festas)
