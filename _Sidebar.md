@@ -25,8 +25,7 @@
 **Diagramas de Sequencias**
 * [Menu](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagramas-de-Sequência)
 * [Cadastrar Forma de Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Forma-de-Pagamento-Sequência)
-* [Cadastrar Conta Cliente](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Conta-Cliente-Sequ%C3%AAncia)
-* [Cadastrar Conta Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Conta-Prestador-Sequ%C3%AAncia)
+* [Cadastrar Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Conta-Sequ%C3%AAncia)
 * [Manter Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Conta-Sequência)
 * [Manter Festa](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Festa-Sequência)
 * [Reservar Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reservar-Prestador-Sequência)
