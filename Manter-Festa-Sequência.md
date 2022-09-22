@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/1021850301847838730/1021850367761330227/Manter_Festa.drawio.png)
+![Manter Festa drawio](https://user-images.githubusercontent.com/65249150/191633376-0f2b3254-d1ad-41a7-b6fb-f5dd950db1af.png)
