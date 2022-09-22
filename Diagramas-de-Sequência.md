@@ -10,4 +10,4 @@
 * [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Proposta-Sequência)
 * [Cancelar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cancelar-Presen%C3%A7a-Sequencia)
 * [Visualizar Festas](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Visualizar-Festas-Sequencia)
-* [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Comprovar-Presen%C3%A7a---Sequencia)Marinaro/ModelagemSoftware/wiki/Manter-Festa-Sequ%C3%AAncia)
+* [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Comprovar-Presen%C3%A7a---Sequencia)
