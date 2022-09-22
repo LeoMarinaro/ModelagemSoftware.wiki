@@ -6,7 +6,6 @@
 * [Cadastrar Forma de Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Forma-de-Pagamento)
 * [Cadastrar Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cadastrar-Conta)
 * [Manter Conta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Conta)
-* [Buscar Banda](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Buscar-Banda)
 * [Manter Festa](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Manter-Festa)
 * [Reservar Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reservar-Prestador)
 * [Avaliar Festa](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Festa)
