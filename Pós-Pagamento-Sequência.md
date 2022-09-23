@@ -1,1 +1,1 @@
-![Pós Pagamento drawio](https://user-images.githubusercontent.com/65249150/192025301-cb2346fd-8011-45f2-9a3a-9e1af7eb471d.png)
+![Pós Pagamento drawio (1)](https://user-images.githubusercontent.com/65249150/192025520-47915bf9-bf13-43d4-9a9c-8f0e8bfba6ff.png)
