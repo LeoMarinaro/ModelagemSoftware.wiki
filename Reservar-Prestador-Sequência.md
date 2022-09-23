@@ -1,1 +1,2 @@
-![Reservar Prestador drawio (1)](https://user-images.githubusercontent.com/65249150/191635930-5fd618bf-bbf8-41c8-bde2-47fb293b0ace.png)
+![Reservar Prestador drawio](https://user-images.githubusercontent.com/65249150/191996731-584bf8c7-9c2c-4f83-b825-fb312289b6c9.png)
+
