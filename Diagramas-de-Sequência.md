@@ -6,4 +6,5 @@
 * [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Comprovar-Presença-Sequência)
 * [Visualizar Festas](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Visualizar-Festas-Sequência)
 * [Cancelar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cancelar-Presença-Sequência)
-* [Cancelar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cancelar-Presença-Sequência)
+* [Pré Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pré-Pagamento-Sequência)
+* [Pós Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pós-Pagamento-Sequência)
