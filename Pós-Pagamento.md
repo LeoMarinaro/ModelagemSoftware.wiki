@@ -15,7 +15,7 @@
 | --- | --- |
 | 1.1. O Cliente inicia o pós-pagamento; | 1.2. O sistema exibe as opções de pagamento; |
 | 1.3. O Cliente seleciona o pagamento por PIX; | 1.4. O sistema exibe o código PIX e aguarda o pagamento; |
-| 1.5. O Cliente realiza o pagamento por PIX; | 1.6. O sistema confirma o paga; |
-| 1.7. O Cliente confirma o cartão selecionado; | 1.8. O sistema realiza o pós pagamento, envia para o prestador e exibe a tela de avaliação do profissional|
+| 1.5. O Cliente realiza o pagamento por PIX; | 1.6. O sistema pede confirmação do pagamento; |
+| 1.7. O Cliente confirma o pagamento; | 1.8. O sistema realiza o pós pagamento, envia para o prestador e exibe a tela de avaliação do profissional|
 
 * Em ambos os casos, ir para [Avaliar Festa](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliar-Festa)
