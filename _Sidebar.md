@@ -36,3 +36,7 @@
 * [Cancelar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cancelar-Presen%C3%A7a-Sequência)
 * [Visualizar Festas](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Visualizar-Festas-Sequência)
 * [Comprovar Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Comprovar-Presen%C3%A7a-Sequência)
+
+**Diagramas de Estado**
+* [Menu](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagramas-de-Estado)
+* [Avaliação]((https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliação-Estado)
