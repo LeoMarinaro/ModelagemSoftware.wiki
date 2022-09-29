@@ -40,3 +40,4 @@
 **Diagramas de Estado**
 * [Menu](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagramas-de-Estado)
 * [Avaliação](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliação-Estado)
+* [Cliente](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cliente-Estado)
