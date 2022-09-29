@@ -44,5 +44,5 @@
 * [Festa](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Estado)
 * [Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Pagamento-Estado)
 * [Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Prestador-Estado)
-* [Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Estado)
-* [Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Estado)
+* [Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Presen%C3%A7a-Estado)
+* [Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Proposta-Estado)
