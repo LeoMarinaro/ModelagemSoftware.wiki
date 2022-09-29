@@ -41,8 +41,8 @@
 * [Menu](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagramas-de-Estado)
 * [Avaliação](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avaliação-Estado)
 * [Cliente](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Cliente-Estado)
-* [Festa]
-* [Pagamento]
-* [Prestador]
-* [Presença]
-* [Proposta]
+* [Festa](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Estado)
+* [Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Estado)
+* [Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Estado)
+* [Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Estado)
+* [Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Estado)
