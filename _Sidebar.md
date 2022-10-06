@@ -48,6 +48,6 @@
 * [Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Proposta-Estado)
 
 **Diagramas de Atividades**
-* [Menu]
+* [Menu](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Menu-Atividades)
 * [Pré-Pagamento]
 * [Pós-Pagamento]
