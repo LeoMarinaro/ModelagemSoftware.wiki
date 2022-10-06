@@ -50,7 +50,7 @@
 **Diagramas de Atividades**
 * [Menu](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-de-Atividades)
 * [Reserva Cliente](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reserva-Cliente-Atividade)
-* [Reserva Cliente](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reserva-Prestador-Atividade)
+* [Reserva Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reserva-Prestador-Atividade)
 * [Festa Cliente](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Cliente-Atividade)
 * [Festa Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Prestador-Atividade)
 * [Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Atividades-Pr%C3%A9-Pagamento)
