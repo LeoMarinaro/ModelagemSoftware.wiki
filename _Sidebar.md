@@ -46,3 +46,8 @@
 * [Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Prestador-Estado)
 * [Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Presen%C3%A7a-Estado)
 * [Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Proposta-Estado)
+
+**Diagramas de Atividades**
+* [Menu]
+* [Pré-Pagamento]
+* [Pós-Pagamento]
