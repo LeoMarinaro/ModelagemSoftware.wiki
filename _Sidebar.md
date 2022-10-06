@@ -48,7 +48,7 @@
 * [Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Proposta-Estado)
 
 **Diagramas de Atividades**
-* [Menu](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Menu-Atividades)
+* [Menu](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-de-Atividades)
 * [Reserva](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Reserva-Atividade)
 * [Festa](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Festa-Atividade)
 * [Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Atividades-Pr%C3%A9-Pagamento)
