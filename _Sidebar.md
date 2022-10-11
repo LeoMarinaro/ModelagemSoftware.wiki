@@ -53,4 +53,4 @@
 * [Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Prestador-Atividade)
 * [Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Atividades-Pr%C3%A9-Pagamento)
 * [Pós-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Atividades-P%C3%B3s-Pagamento)
-* [Livre](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Livre-Atividade)
+* [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avalia-Proposta-Atividade)
