@@ -54,3 +54,7 @@
 * [Pré-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Atividades-Pr%C3%A9-Pagamento)
 * [Pós-Pagamento](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Atividades-P%C3%B3s-Pagamento)
 * [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avalia-Proposta-Atividade)
+
+**Diagrama de Componentes**
+
+**Diagrama de Implantação**
