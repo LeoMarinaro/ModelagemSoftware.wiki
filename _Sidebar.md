@@ -56,5 +56,7 @@
 * [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avalia-Proposta-Atividade)
 
 **Diagrama de Componentes**
+* [Diagrama]
 
 **Diagrama de Implantação**
+* [Diagrama](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
