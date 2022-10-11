@@ -5,3 +5,4 @@
 * [Prestador](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Prestador-Estado)
 * [Presença](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Presença-Estado)
 * [Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Proposta-Estado)
+* [Avaliar Proposta](https://github.com/LeoMarinaro/ModelagemSoftware/wiki/Avalia-Proposta-Atividade)
