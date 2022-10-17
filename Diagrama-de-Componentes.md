@@ -1,2 +1,1 @@
-![Componentes drawio (2)](https://user-images.githubusercontent.com/65249150/196303266-8cb706af-c84a-4c3f-b1f6-32b06e8f39cb.png)
-
+![Componentes drawio (3)](https://user-images.githubusercontent.com/65249150/196303316-2e7f6c3d-6c24-47a3-ab83-9e543f6e499c.png)
